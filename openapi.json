@@ -21,6 +21,7 @@
         "properties": {
           "ifc": {
             "contentMediaType": "application/octet-stream",
+            "format": "binary",
             "title": "Ifc",
             "type": "string"
           },
@@ -39,6 +40,7 @@
             "anyOf": [
               {
                 "contentMediaType": "application/octet-stream",
+                "format": "binary",
                 "type": "string"
               },
               {
